@@ -1,0 +1,11 @@
+metrik,naive_bayes,keyword_baseline
+TP,10,6
+TN,9,10
+FP,1,0
+FN,0,4
+Akurasi,0.95,0.8
+Precision,0.9091,1.0
+Recall,1.0,0.6
+F1,0.9524,0.75
+FPR,0.1,0.0
+waktu_inferensi_ms_20berita,0.66,

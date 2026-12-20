@@ -1,0 +1,7 @@
+id,kategori,label_asli,prediksi_nb,p_hoaks,status_nb,prediksi_keyword,status_keyword
+B01,Klarifikasi yang memuat kata-kata hoaks,Fakta,Hoaks,0.9909,GAGAL,Fakta,BERHASIL
+B02,Berita resmi singkat tanpa kata khas,Fakta,Fakta,0.0295,BERHASIL,Fakta,BERHASIL
+B03,Clickbait halus tanpa tanda seru,Hoaks,Hoaks,0.5086,BERHASIL,Fakta,GAGAL
+B04,Hoaks berbungkus 'studi',Hoaks,Fakta,0.0884,GAGAL,Fakta,GAGAL
+B05,Berita benar bergaya clickbait,Fakta,Hoaks,0.8793,GAGAL,Hoaks,GAGAL
+B06,Berita cek fakta,Fakta,Hoaks,0.8535,GAGAL,Fakta,BERHASIL

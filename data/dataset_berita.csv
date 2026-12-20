@@ -1,0 +1,51 @@
+id,split,judul_berita,label,kategori_kasus
+1,train,"VIRAL!! Minum air rebusan daun sirih tiga kali sehari terbukti sembuhkan diabetes dalam seminggu, sebarkan!",Hoaks,Klaim kesehatan ajaib
+2,train,"Pemerintah bagikan bantuan tunai Rp5 juta untuk semua warga, cukup isi data di link bit.ly/bansos-2026",Hoaks,Bantuan palsu + tautan
+3,train,"Pesan berantai: besok jaringan seluler mati total se-Indonesia, segera simpan nomor penting",Hoaks,Pesan berantai
+4,train,"MENGEJUTKAN! Vaksin ternyata mengandung chip pelacak, dokter ini akhirnya buka suara",Hoaks,Teori konspirasi
+5,train,"Beredar video gempa besar akan terjadi malam ini pukul 23.00, warga diminta mengungsi sekarang juga",Hoaks,Prediksi bencana palsu
+6,train,"Wajib tahu! Makan bawang putih mentah setiap pagi bisa cegah semua jenis kanker",Hoaks,Klaim kesehatan ajaib
+7,train,"Sebarkan sebelum dihapus! Rahasia besar yang disembunyikan media soal air minum kemasan",Hoaks,Clickbait konspirasi
+8,train,"Kampus akan meliburkan perkuliahan selama satu bulan penuh mulai besok, info dari grup sebelah",Hoaks,Pengumuman palsu tanpa sumber
+9,train,"Heboh! Telur palsu dari plastik beredar di pasar tradisional, jangan sampai tertipu",Hoaks,Isu pangan palsu
+10,train,"Minum air es setelah makan bikin lemak menggumpal dan sebabkan serangan jantung, viral di media sosial",Hoaks,Klaim kesehatan menyesatkan
+11,train,"Kirim pesan ini ke 10 grup dan pulsa Rp100 ribu langsung masuk otomatis ke nomor anda",Hoaks,Pesan berantai berhadiah
+12,train,"Terbukti ampuh! Rendam kaki dengan air garam bisa keluarkan racun dari tubuh dalam 30 menit",Hoaks,Klaim kesehatan ajaib
+13,train,"BREAKING!! Sinyal ponsel 5G jadi penyebab burung mati massal, para ahli bungkam",Hoaks,Teori konspirasi teknologi
+14,train,"Beredar kabar semua SIM kedaluwarsa wajib diganti baru minggu ini, kalau tidak kena denda Rp10 juta",Hoaks,Aturan palsu
+15,train,"Awas! Ada penculikan anak modus permen di semua sekolah dasar, bagikan ke semua orang tua",Hoaks,Isu keamanan provokatif
+16,train,"BMKG prakirakan hujan dengan intensitas sedang hingga lebat di sebagian wilayah Jawa Barat pekan depan",Fakta,Prakiraan cuaca resmi
+17,train,"Pemerintah kota resmikan halte bus baru di dekat kawasan kampus untuk mendukung transportasi publik",Fakta,Berita pemerintah daerah
+18,train,"Dinas kesehatan imbau warga lakukan pemberantasan sarang nyamuk menjelang musim hujan",Fakta,Imbauan kesehatan resmi
+19,train,"Universitas buka pendaftaran beasiswa prestasi semester genap, pendaftaran ditutup akhir Januari",Fakta,Informasi akademik
+20,train,"Harga cabai rawit di pasar tradisional naik sekitar 15 persen akibat cuaca ekstrem",Fakta,Berita ekonomi
+21,train,"Tim mahasiswa raih juara dua lomba robotika tingkat nasional yang digelar di Surabaya",Fakta,Berita prestasi
+22,train,"Kementerian Kesehatan catat penurunan kasus demam berdarah dibandingkan tahun lalu",Fakta,Data kesehatan resmi
+23,train,"PLN jadwalkan pemeliharaan jaringan listrik di beberapa kecamatan pada Sabtu pukul 08.00 hingga 12.00",Fakta,Pengumuman layanan resmi
+24,train,"Perpustakaan kampus perpanjang jam layanan hingga pukul 21.00 selama masa ujian akhir semester",Fakta,Informasi kampus
+25,train,"Polisi lakukan rekayasa lalu lintas di sekitar stadion saat pertandingan sepak bola akhir pekan",Fakta,Informasi lalu lintas
+26,train,"Penelitian dosen kampus tentang pengolahan sampah plastik terbit di jurnal internasional",Fakta,Berita riset
+27,train,"Pemerintah daerah salurkan bantuan logistik kepada warga terdampak banjir di tiga desa",Fakta,Berita bencana resmi
+28,train,"KRL Commuter Line tambah jadwal perjalanan pada jam sibuk mulai bulan depan",Fakta,Informasi transportasi
+29,train,"Festival kuliner UMKM digelar di alun-alun kota selama tiga hari dan diikuti 120 pelaku usaha",Fakta,Berita kegiatan
+30,train,"Kampus gelar vaksinasi influenza gratis bagi mahasiswa dan dosen di klinik kampus",Fakta,Informasi kesehatan kampus
+31,test,"VIRAL! Minum air kelapa campur garam bisa sembuhkan darah tinggi dalam 3 hari, sebarkan ke keluarga",Hoaks,Klaim kesehatan ajaib
+32,test,"Pemerintah bagikan kuota internet gratis 100GB untuk pelajar, klaim sekarang di link s.id/kuota-pelajar",Hoaks,Bantuan palsu + tautan
+33,test,"Pesan berantai: WhatsApp akan berbayar mulai bulan depan kecuali anda teruskan pesan ini ke 20 kontak",Hoaks,Pesan berantai
+34,test,"MENGEJUTKAN! Masker kain ternyata menyebabkan kekurangan oksigen dan kerusakan otak, dokter bungkam",Hoaks,Klaim kesehatan menyesatkan
+35,test,"Beredar kabar tsunami besar akan menerjang pantai selatan besok pagi, warga diminta segera mengungsi",Hoaks,Prediksi bencana palsu
+36,test,"Sebarkan! Beras plastik ditemukan di minimarket, rahasia yang ditutupi pemerintah",Hoaks,Isu pangan palsu
+37,test,"Heboh!! Uang kertas lama tidak berlaku lagi mulai besok, segera tukarkan sebelum hangus",Hoaks,Aturan palsu
+38,test,"Terbukti ampuh, tempelkan bawang merah di telapak kaki saat tidur untuk usir semua penyakit",Hoaks,Klaim kesehatan ajaib
+39,test,"BREAKING!! Air keran mengandung zat berbahaya pemicu kanker, para ahli akhirnya buka suara",Hoaks,Clickbait konspirasi
+40,test,"Wajib tahu! Mulai besok pengendara motor tanpa sarung tangan akan ditilang denda Rp1 juta",Hoaks,Aturan palsu
+41,test,"BMKG imbau masyarakat waspada potensi angin kencang di wilayah pesisir selatan selama tiga hari ke depan",Fakta,Edge case: peringatan cuaca resmi
+42,test,"Dinas kesehatan gelar pemeriksaan kesehatan gratis untuk lansia di puskesmas kecamatan",Fakta,Edge case: kata gratis dalam berita resmi
+43,test,"Mahasiswa kampus kembangkan aplikasi pendeteksi kualitas udara berbasis sensor sederhana",Fakta,Berita riset mahasiswa
+44,test,"Harga bawang merah di pasar turun setelah panen raya di beberapa daerah sentra produksi",Fakta,Edge case: kata bawang dalam berita ekonomi
+45,test,"Pemerintah kota tutup sementara jalan utama untuk perbaikan drainase selama dua minggu",Fakta,Informasi pemerintah daerah
+46,test,"Universitas umumkan jadwal wisuda periode Februari akan digelar secara luring di gedung serbaguna",Fakta,Informasi akademik
+47,test,"Polisi imbau warga tidak menyebarkan pesan berantai tentang penculikan anak yang belum terverifikasi",Fakta,Edge case: berita klarifikasi hoaks
+48,test,"Pemerintah daerah salurkan bantuan beras kepada keluarga penerima manfaat melalui kantor kelurahan",Fakta,Edge case: bantuan resmi
+49,test,"Kampus adakan seminar literasi digital untuk membantu mahasiswa mengenali berita palsu",Fakta,Edge case: berita tentang literasi hoaks
+50,test,"PLN imbau pelanggan waspada penipuan yang mengatasnamakan petugas pemeriksa meteran listrik",Fakta,Edge case: imbauan resmi bernada waspada

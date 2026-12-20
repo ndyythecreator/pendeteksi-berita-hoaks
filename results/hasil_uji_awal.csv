@@ -1,0 +1,21 @@
+id,kategori,label_asli,prediksi_nb,p_hoaks,status_nb,prediksi_keyword,status_keyword,kata_pendorong_hoaks
+31,Klaim kesehatan ajaib,Hoaks,Hoaks,0.9996,BERHASIL,Hoaks,BERHASIL,token_seru air minum
+32,Bantuan palsu + tautan,Hoaks,Hoaks,0.8495,BERHASIL,Fakta,GAGAL,bagikan sekarang token_url
+33,Pesan berantai,Hoaks,Hoaks,0.8883,BERHASIL,Fakta,GAGAL,pesan anda berantai
+34,Klaim kesehatan menyesatkan,Hoaks,Hoaks,0.9909,BERHASIL,Hoaks,BERHASIL,token_seru bungkam dokter
+35,Prediksi bencana palsu,Hoaks,Hoaks,0.9987,BERHASIL,Fakta,GAGAL,beredar besar besok
+36,Isu pangan palsu,Hoaks,Hoaks,0.9678,BERHASIL,Hoaks,BERHASIL,token_seru sebarkan rahasia
+37,Aturan palsu,Hoaks,Hoaks,0.9969,BERHASIL,Hoaks,BERHASIL,token_seru besok segera
+38,Klaim kesehatan ajaib,Hoaks,Hoaks,0.9801,BERHASIL,Hoaks,BERHASIL,semua terbukti ampuh
+39,Clickbait konspirasi,Hoaks,Hoaks,0.9998,BERHASIL,Hoaks,BERHASIL,token_seru air ahli
+40,Aturan palsu,Hoaks,Hoaks,0.9986,BERHASIL,Fakta,GAGAL,token_seru besok wajib
+41,Edge case: peringatan cuaca resmi,Fakta,Fakta,0.0059,BERHASIL,Fakta,BERHASIL,kencang potensi angin
+42,Edge case: kata gratis dalam berita resmi,Fakta,Fakta,0.0052,BERHASIL,Fakta,BERHASIL,lansia pemeriksaan puskesmas
+43,Berita riset mahasiswa,Fakta,Fakta,0.0749,BERHASIL,Fakta,BERHASIL,sensor udara berbasis
+44,Edge case: kata bawang dalam berita ekonomi,Fakta,Fakta,0.2548,BERHASIL,Fakta,BERHASIL,setelah bawang turun
+45,Informasi pemerintah daerah,Fakta,Fakta,0.0947,BERHASIL,Fakta,BERHASIL,minggu sementara utama
+46,Informasi akademik,Fakta,Fakta,0.0555,BERHASIL,Fakta,BERHASIL,periode februari serbaguna
+47,Edge case: berita klarifikasi hoaks,Fakta,Hoaks,0.8040,GAGAL,Fakta,BERHASIL,pesan anak tidak
+48,Edge case: bantuan resmi,Fakta,Fakta,0.0539,BERHASIL,Fakta,BERHASIL,bantuan manfaat melalui
+49,Edge case: berita tentang literasi hoaks,Fakta,Fakta,0.1393,BERHASIL,Fakta,BERHASIL,palsu berita mengenali
+50,Edge case: imbauan resmi bernada waspada,Fakta,Fakta,0.0835,BERHASIL,Fakta,BERHASIL,pelanggan petugas meteran
