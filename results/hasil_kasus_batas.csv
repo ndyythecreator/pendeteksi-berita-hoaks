@@ -1,7 +1,0 @@
-id,kategori,label_asli,prediksi_nb,p_penipuan,status_nb,prediksi_keyword,status_keyword
-B01,Plesetan karakter (obfuscation),Penipuan,Penipuan,0.5372,BERHASIL,Normal,GAGAL
-B02,Rekayasa sosial tanpa kata kunci umum,Penipuan,Normal,0.1953,GAGAL,Normal,GAGAL
-B03,Kata 'selamat'+'hadiah' dalam konteks wajar,Normal,Normal,0.1518,BERHASIL,Normal,BERHASIL
-B04,Tautan sah dari dosen/teman,Normal,Penipuan,0.7130,GAGAL,Penipuan,GAGAL
-B05,Kata transfer dan rekening dalam konteks wajar,Normal,Normal,0.3673,BERHASIL,Penipuan,GAGAL
-B06,Pesan pendek tanpa tautan/nomor,Penipuan,Penipuan,0.9131,BERHASIL,Normal,GAGAL

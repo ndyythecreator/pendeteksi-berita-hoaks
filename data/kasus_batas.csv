@@ -1,7 +1,0 @@
-id,teks,label,kategori
-B01,"Pinj0l cepet c41r tnp ribet, hub 0812xxxx",Penipuan,Plesetan karakter (obfuscation)
-B02,"Halo kak, saya admin kampus, mohon kirim foto KTM dan PIN m-banking untuk validasi beasiswa",Penipuan,Rekayasa sosial tanpa kata kunci umum
-B03,"Selamat ya atas kelulusanmu! Hadiahnya nanti aku kasih pas ketemu",Normal,Kata 'selamat'+'hadiah' dalam konteks wajar
-B04,"Klik link zoom ini untuk kuliah pengganti: zoom.us/j/123",Normal,Tautan sah dari dosen/teman
-B05,"Rekening kamu udah aku transfer 200rb buat patungan kado",Normal,Kata transfer dan rekening dalam konteks wajar
-B06,"Yth pelanggan, poin anda akan hangus besok. Tukarkan segera",Penipuan,Pesan pendek tanpa tautan/nomor
