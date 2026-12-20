@@ -1,0 +1,21 @@
+id,kategori,label_asli,prediksi_nb,p_penipuan,status_nb,prediksi_keyword,status_keyword,kata_pendorong_penipuan
+31,Undian berhadiah + tautan pendek,Penipuan,Penipuan,0.9999,BERHASIL,Penipuan,BERHASIL,token_url klik anda
+32,Modus kurir ekspedisi (phishing),Penipuan,Penipuan,0.9986,BERHASIL,Normal,GAGAL,token_url segera anda
+33,Pinjaman online ilegal,Penipuan,Penipuan,0.9913,BERHASIL,Normal,GAGAL,wa cair hub
+34,Impersonasi perbankan + link palsu,Penipuan,Penipuan,0.9962,BERHASIL,Penipuan,BERHASIL,token_url anda info
+35,Lowongan kerja bodong,Penipuan,Penipuan,0.9387,BERHASIL,Normal,GAGAL,token_url kerja paruh
+36,Penipuan darurat keluarga,Penipuan,Penipuan,0.8466,BERHASIL,Penipuan,BERHASIL,mama pulsa nomor
+37,Penipuan dengan singkatan,Penipuan,Penipuan,0.9615,BERHASIL,Normal,GAGAL,anda dpt pulsa
+38,Ancaman pemutusan layanan,Penipuan,Penipuan,0.7862,BERHASIL,Normal,GAGAL,segera rek token_angka
+39,Voucher belanja palsu,Penipuan,Penipuan,0.9810,BERHASIL,Penipuan,BERHASIL,token_url dpt 500rb
+40,Phishing dompet digital,Penipuan,Penipuan,0.9943,BERHASIL,Normal,GAGAL,token_url anda batalkan
+41,Edge case: SMS OTP resmi bank,Normal,Normal,0.0126,BERHASIL,Normal,BERHASIL,bank token_angka termasuk
+42,Pesan kurir/teman sehari-hari,Normal,Normal,0.1990,BERHASIL,Normal,BERHASIL,udah makasih pos
+43,Informasi perkuliahan,Normal,Normal,0.0059,BERHASIL,Normal,BERHASIL,kecerdasan guys 2304
+44,Edge case: Notifikasi bank ada nominal uang,Normal,Normal,0.2346,BERHASIL,Normal,BERHASIL,saldo debit sisa
+45,Pesan personal nomor baru,Normal,Normal,0.0486,BERHASIL,Normal,BERHASIL,nomor tugas tolong
+46,Edge case: Promo resmi operator,Normal,Normal,0.4597,BERHASIL,Normal,BERHASIL,kuota resmi 30
+47,Percakapan harian mahasiswa,Normal,Normal,0.0523,BERHASIL,Normal,BERHASIL,rancangan sore m2
+48,Pengingat akademik,Normal,Normal,0.2984,BERHASIL,Normal,BERHASIL,e learning tugas
+49,Konfirmasi pembayaran resmi,Normal,Normal,0.0017,BERHASIL,Normal,BERHASIL,tagihan rp180rb pembayaran
+50,Permintaan dokumen kerja/kuliah,Normal,Normal,0.2346,BERHASIL,Normal,BERHASIL,sebelum pdf tolong
