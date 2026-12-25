@@ -21,6 +21,8 @@ src/baseline_keyword.py   baseline rule-based keyword matching
 src/evaluate.py           uji awal 20 kasus + metrik + perbandingan baseline
 src/test_kasus_batas.py   uji kasus batas
 src/predict.py            klasifikasi satu judul berita dari baris perintah
+src/llm_component.py      komponen LLM (Google Gemini): zero-shot + penjelas alasan
+src/evaluate_llm.py       evaluasi M4: NB vs keyword vs LLM vs LLM+NB, biaya & latensi
 results/                  keluaran uji (dibuat otomatis)
 ```
 
@@ -66,5 +68,36 @@ Detail per kasus ada di `results/hasil_uji_awal.csv` dan `results/hasil_kasus_ba
 ## Catatan dataset
 Dataset disusun mandiri oleh kelompok sebagai contoh sintetis yang meniru pola judul berita hoaks dan berita faktual. Isinya bukan kutipan berita sungguhan dan tidak boleh dipakai sebagai sumber informasi.
 
-## Rencana M4
-Komponen LLM (pembanding zero-shot + penjelas alasan) ditambahkan di `src/llm_component.py`.
+## Komponen LLM (Milestone 4)
+LLM yang dipakai: **Google Gemini API** (tier gratis). Dua peran:
+1. **Zero-shot** — LLM mengklasifikasikan judul tanpa bantuan Naive Bayes (pembanding).
+2. **Penjelas (LLM + NB)** — LLM menerima judul + hasil Naive Bayes (label, P(Hoaks), kata pendorong),
+   lalu memberi label akhir dan penjelasan singkat untuk pengguna.
+
+### Menyiapkan API key
+1. Buat API key di https://aistudio.google.com/apikey (login akun Google).
+2. Atur di Terminal (berlaku untuk jendela Terminal itu saja). **Jangan tulis key di kode atau commit ke GitHub.**
+```bash
+export GEMINI_API_KEY="isi_api_key"      # Mac/Linux
+set GEMINI_API_KEY=isi_api_key           # Windows CMD
+```
+Opsional: pilih model tertentu dengan `export GEMINI_MODEL="nama-model"`. Jika tidak diatur,
+program otomatis memilih model *flash-lite*/*flash* yang tersedia.
+
+### Menjalankan
+```bash
+# Uji koneksi dengan satu judul
+python src/llm_component.py "VIRAL! Minum air garam sembuhkan semua penyakit, sebarkan"
+
+# Evaluasi lengkap: 20 kasus uji + 6 kasus batas, 2 mode LLM (52 panggilan, ±6 menit)
+python src/evaluate_llm.py
+
+# Hitung ulang metrik dari jawaban LLM yang sudah tersimpan (tanpa API key)
+python src/evaluate_llm.py --from-cache
+```
+Jawaban mentah LLM tersimpan di `results/llm_raw.jsonl`, sehingga hasil evaluasi dapat diperiksa
+dan dihitung ulang tanpa memanggil API. Jika kuota habis di tengah jalan, jalankan ulang perintah
+yang sama — program melanjutkan dari judul terakhir.
+
+Keluaran: `results/hasil_llm.csv` (per kasus, termasuk alasan dan tanda kemungkinan halusinasi),
+`results/metrik_m4.csv` (metrik keempat sistem), `results/biaya_llm.csv` (latensi, token, biaya).

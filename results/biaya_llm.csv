@@ -1,0 +1,3 @@
+sistem,latensi_rata_s,latensi_maks_s,token_masuk_rata,token_keluar_rata,estimasi_biaya_per_1000_judul_usd,json_valid,kasus_ber_flag
+LLM zero-shot,2.301,5.447,150.3,73.1,0.2278,26/26,0/26
+LLM + NB (penjelas),2.544,6.882,287.2,87.5,0.3049,26/26,0/26

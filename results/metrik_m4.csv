@@ -1,0 +1,5 @@
+sistem,TP,TN,FP,FN,Akurasi,Precision,Recall,F1,FPR,benar_kasus_batas
+Naive Bayes,10,9,1,0,0.95,0.9091,1.0,0.9524,0.1,2/6
+Baseline keyword,6,10,0,4,0.8,1.0,0.6,0.75,0.0,3/6
+LLM zero-shot,10,10,0,0,1.0,1.0,1.0,1.0,0.0,6/6
+LLM + NB (penjelas),10,10,0,0,1.0,1.0,1.0,1.0,0.0,4/6
