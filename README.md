@@ -43,7 +43,11 @@ python src/predict.py "Heboh! Minum teh hijau terbukti sembuhkan kanker, sebarka
 
 # 4. Mode interaktif
 python src/predict.py
+
+# 5. Dengan penjelasan LLM (mode penjelas v2; butuh GEMINI_API_KEY)
+python src/predict.py --llm "Heboh! Minum teh hijau terbukti sembuhkan kanker, sebarkan"
 ```
+Setiap hasil disertai pesan peringatan bahwa sistem menilai pola bahasa judul, bukan memverifikasi fakta.
 
 ## Contoh keluaran
 ```
