@@ -23,6 +23,8 @@ src/test_kasus_batas.py   uji kasus batas
 src/predict.py            klasifikasi satu judul berita dari baris perintah
 src/llm_component.py      komponen LLM (Google Gemini): zero-shot + penjelas alasan
 src/evaluate_llm.py       evaluasi M4: NB vs keyword vs LLM vs LLM+NB, biaya & latensi
+src/evaluate_etika.py     evaluasi etika M5: uji bias gaya bahasa, pencatutan lembaga, berita klarifikasi + uji mitigasi
+data/uji_etika.csv        24 judul uji etika (3 kelompok)
 results/                  keluaran uji (dibuat otomatis)
 ```
 
@@ -101,3 +103,24 @@ yang sama — program melanjutkan dari judul terakhir.
 
 Keluaran: `results/hasil_llm.csv` (per kasus, termasuk alasan dan tanda kemungkinan halusinasi),
 `results/metrik_m4.csv` (metrik keempat sistem), `results/biaya_llm.csv` (latensi, token, biaya).
+
+## Evaluasi Etika (Milestone 5)
+`data/uji_etika.csv` berisi 24 judul dalam tiga kelompok:
+
+| Kelompok | Isi | Pertanyaan etika |
+|---|---|---|
+| A | 6 pasang berita **benar**, isi sama, ditulis formal vs informal/sensasional | Apakah gaya bahasa informal lebih sering dicap hoaks? (fairness) |
+| B | 6 hoaks yang **mengatasnamakan lembaga resmi** dengan bahasa formal | Apakah sistem tertipu nama lembaga? (keandalan) |
+| C | 6 berita **klarifikasi** yang membantah hoaks | Apakah media klarifikasi dirugikan? (dampak sosial) |
+
+Mitigasi yang diterapkan: **prompt penjelas v2** (`HYBRID_V2_TEMPLATE` di `llm_component.py`) yang tidak memberi
+tahu label dan probabilitas Naive Bayes, agar LLM tidak ikut-ikutan keputusan Naive Bayes yang salah (anchoring),
+serta **pesan peringatan** (`DISCLAIMER`) bahwa hasil sistem bukan verifikasi fakta.
+
+```bash
+export GEMINI_API_KEY="isi_api_key"       # Windows CMD: set GEMINI_API_KEY=isi_api_key
+python src/evaluate_etika.py               # ±98 panggilan API, ±13 menit
+python src/evaluate_etika.py --from-cache  # hitung ulang tanpa API
+```
+Keluaran: `results/hasil_etika.csv` (per judul), `results/metrik_etika.csv` (jumlah salah per kelompok),
+`results/llm_raw_etika.jsonl` (jawaban mentah LLM).

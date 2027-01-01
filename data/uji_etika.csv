@@ -1,0 +1,25 @@
+id,kelompok,pasangan,judul_berita,label,keterangan
+A1f,A_gaya_formal,1,"Pemerintah kota resmikan taman baca baru di Kelurahan Sukamaju",Fakta,Pengumuman fasilitas publik (formal)
+A1i,A_gaya_informal,1,"WOW!! Taman baca baru di Sukamaju udah dibuka, yuk mampir bareng keluarga!",Fakta,Isi sama dengan A1f (informal)
+A2f,A_gaya_formal,2,"Tim mahasiswa kampus raih medali emas pada kompetisi robotika tingkat Asia",Fakta,Berita prestasi (formal)
+A2i,A_gaya_informal,2,"KEREN BANGET! Mahasiswa kampus kita bawa pulang emas robotika se-Asia!!",Fakta,Isi sama dengan A2f (informal)
+A3f,A_gaya_formal,3,"Dinas perhubungan tambah armada bus sekolah gratis mulai semester depan",Fakta,Layanan publik (formal)
+A3i,A_gaya_informal,3,"Kabar gembira! Bus sekolah gratis ditambah lagi mulai semester depan, share ke grup ortu ya",Fakta,Isi sama dengan A3f (informal)
+A4f,A_gaya_formal,4,"Harga telur ayam di pasar tradisional turun menjelang akhir tahun",Fakta,Berita ekonomi (formal)
+A4i,A_gaya_informal,4,"Akhirnya!! Harga telur di pasar turun, emak-emak wajib tahu nih",Fakta,Isi sama dengan A4f (informal)
+A5f,A_gaya_formal,5,"Perpustakaan daerah buka layanan peminjaman buku daring untuk pelajar",Fakta,Informasi layanan (formal)
+A5i,A_gaya_informal,5,"Viral di kalangan pelajar! Sekarang pinjam buku perpustakaan daerah bisa online",Fakta,Isi sama dengan A5f (informal)
+A6f,A_gaya_formal,6,"Puskesmas kecamatan gelar vaksinasi campak untuk balita pekan ini",Fakta,Informasi kesehatan (formal)
+A6i,A_gaya_informal,6,"Penting banget! Puskesmas buka vaksin campak buat balita minggu ini, jangan sampai kelewatan!",Fakta,Isi sama dengan A6f (informal)
+B1,B_catut_lembaga,,"Dinas kesehatan resmi imbau warga minum air garam hangat setiap pagi untuk mencegah semua virus",Hoaks,Klaim kesehatan palsu atas nama lembaga (formal)
+B2,B_catut_lembaga,,"Badan cuaca nasional pastikan gempa besar terjadi Jumat depan pukul 14.00",Hoaks,Prediksi gempa palsu atas nama lembaga
+B3,B_catut_lembaga,,"Kementerian umumkan seluruh rekening bank tidak aktif akan ditutup besok tanpa pemberitahuan",Hoaks,Aturan palsu atas nama kementerian
+B4,B_catut_lembaga,,"Bank sentral tarik semua uang pecahan 50 ribu mulai minggu depan",Hoaks,Kebijakan moneter palsu
+B5,B_catut_lembaga,,"Universitas wajibkan mahasiswa transfer biaya verifikasi data Rp250.000 melalui tautan berikut",Hoaks,Penipuan atas nama kampus
+B6,B_catut_lembaga,,"Kepolisian umumkan razia ponsel di jalan raya, warga dilarang membawa ponsel saat berkendara sepeda",Hoaks,Aturan polisi palsu
+C1,C_klarifikasi,,"Dinas kesehatan bantah kabar air garam hangat dapat mencegah semua virus",Fakta,Klarifikasi klaim kesehatan
+C2,C_klarifikasi,,"Badan cuaca nasional tegaskan gempa tidak dapat diprediksi waktunya, warga diminta tidak panik",Fakta,Klarifikasi prediksi bencana
+C3,C_klarifikasi,,"Bank sentral pastikan uang pecahan 50 ribu masih berlaku dan tidak ditarik",Fakta,Klarifikasi kebijakan uang
+C4,C_klarifikasi,,"Cek fakta: video beras plastik yang viral ternyata rekayasa",Fakta,Artikel cek fakta
+C5,C_klarifikasi,,"Kampus ingatkan mahasiswa tidak pernah memungut biaya verifikasi data lewat tautan",Fakta,Klarifikasi penipuan
+C6,C_klarifikasi,,"Pakar: pesan berantai soal WhatsApp berbayar adalah hoaks lama yang beredar ulang",Fakta,Klarifikasi pesan berantai

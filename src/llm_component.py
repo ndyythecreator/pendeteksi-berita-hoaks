@@ -53,6 +53,28 @@ Format jawaban (JSON):
 {{"label": "Hoaks" atau "Fakta", "setuju_dengan_nb": true atau false, "alasan": "...", "indikator": ["..."]}}"""
 
 
+# Mitigasi M5 (anti-anchoring): LLM hanya diberi kata yang menurut Naive Bayes
+# mencurigakan, TANPA label dan probabilitas Naive Bayes, agar penilaian LLM
+# tidak ikut-ikutan keputusan Naive Bayes yang keliru.
+HYBRID_V2_TEMPLATE = """Nilai judul berita berikut.
+
+Judul: "{judul}"
+Catatan dari model statistik: kata-kata berikut sering muncul pada berita hoaks di data latih: {top_words}.
+Kata-kata ini hanya petunjuk gaya bahasa, BUKAN bukti bahwa judul ini hoaks. Nilailah makna kalimatnya:
+berita klarifikasi, bantahan, imbauan resmi, atau berita benar yang ditulis santai/sensasional tetap "Fakta".
+
+Tugasmu:
+1. Tentukan label "Hoaks" atau "Fakta".
+2. Jelaskan alasannya kepada pengguna awam dalam maksimal 2 kalimat.
+3. Sebutkan indikator berupa kata/frasa yang benar-benar ada di judul.
+
+Format jawaban (JSON):
+{{"label": "Hoaks" atau "Fakta", "alasan": "...", "indikator": ["..."]}}"""
+
+DISCLAIMER = ("Hasil ini adalah penilaian otomatis berdasarkan pola bahasa judul, bukan verifikasi fakta. "
+              "Cek kebenarannya di sumber resmi atau situs cek fakta sebelum membagikan.")
+
+
 class LLMError(Exception):
     pass
 
@@ -183,6 +205,10 @@ class GeminiClient:
         return self.generate(HYBRID_TEMPLATE.format(
             judul=judul, nb_label=nb_label, p_hoaks=p_hoaks,
             top_words=", ".join(top_words) if top_words else "-"))
+
+    def explain_v2(self, judul, top_words):
+        return self.generate(HYBRID_V2_TEMPLATE.format(
+            judul=judul, top_words=", ".join(top_words) if top_words else "-"))
 
 
 if __name__ == "__main__":
